@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Per-week artifacts
+weeks/**/data/raw/*
+weeks/**/data/processed/*
+weeks/**/models/*
+weeks/**/outputs/*
+!weeks/**/data/raw/.gitkeep
+!weeks/**/data/processed/.gitkeep
+!weeks/**/models/.gitkeep
+!weeks/**/outputs/.gitkeep
