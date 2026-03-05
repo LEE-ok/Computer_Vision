@@ -5,6 +5,9 @@
 ```bash
 python weeks/week01/src/main.py
 python weeks/week01/src/soccer.py
+python weeks/week01/src/e01_q1_gray_hstack.py
+python weeks/week01/src/e01_q2_paint_brush.py
+python weeks/week01/src/e01_q3_roi_selector.py
 ```
 
 ## 구성

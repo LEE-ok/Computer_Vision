@@ -8,6 +8,9 @@ __pycache__/
 .venv/
 venv/
 
+# Separate submission repository
+cv-assignment-submission/
+
 # Jupyter
 .ipynb_checkpoints/
 
